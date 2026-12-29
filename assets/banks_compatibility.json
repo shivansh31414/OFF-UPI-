@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-28",
+  "disclaimer": "Channel support is marked UNKNOWN unless formally verified against official bank and NPCI documentation. Never assume a channel will succeed solely from this file.",
+  "banks": [
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "shortCode": "SBI",
+      "ifscPrefix": "SBIN",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability and mobile-number linkage before use."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified bank-specific or NPCI UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "shortCode": "HDFC",
+      "ifscPrefix": "HDFC",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "icici",
+      "name": "ICICI Bank",
+      "shortCode": "ICICI",
+      "ifscPrefix": "ICIC",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "pnb",
+      "name": "Punjab National Bank",
+      "shortCode": "PNB",
+      "ifscPrefix": "PUNB",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "bob",
+      "name": "Bank of Baroda",
+      "shortCode": "BOB",
+      "ifscPrefix": "BARB",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "axis",
+      "name": "Axis Bank",
+      "shortCode": "AXIS",
+      "ifscPrefix": "UTIB",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "canara",
+      "name": "Canara Bank",
+      "shortCode": "CNRB",
+      "ifscPrefix": "CNRB",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    },
+    {
+      "id": "union",
+      "name": "Union Bank of India",
+      "shortCode": "UBI",
+      "ifscPrefix": "UBIN",
+      "channels": {
+        "ussd99": {
+          "status": "UNKNOWN",
+          "dialCode": "*99#",
+          "notes": "Verify bank-side *99# availability on your registered SIM."
+        },
+        "ivr123Pay": {
+          "status": "UNKNOWN",
+          "phoneNumber": null,
+          "notes": "Add verified UPI 123PAY number before enabling direct dial."
+        }
+      }
+    }
+  ]
+}
