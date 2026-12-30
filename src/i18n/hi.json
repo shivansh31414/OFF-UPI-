@@ -1,0 +1,69 @@
+{
+  "common": {
+    "appName": "सेतुपे ऑफनेट UPI",
+    "backToHome": "होम पर वापस जाएं",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "retry": "फिर कोशिश करें",
+    "unknown": "अज्ञात"
+  },
+  "onboarding": {
+    "title": "ऑफ़लाइन UPI अब आसान और सुरक्षित",
+    "subtitle": "*99# USSD और UPI 123PAY के लिए मार्गदर्शित सहायता, बिना किसी PIN/OTP संग्रह के।",
+    "getStarted": "शुरू करें",
+    "privacyTitle": "गोपनीयता सर्वोपरि",
+    "privacyBody": "SetuPay में कोई READ_SMS, CALL_PHONE या UPI PIN / OTP फ़ील्ड नहीं है।"
+  },
+  "home": {
+    "quickPay": "ऑफ़लाइन भुगतान शुरू करें",
+    "healthCheck": "हेल्थ चेक",
+    "history": "लेनदेन इतिहास",
+    "settings": "सेटिंग्स और गोपनीयता",
+    "offlineReady": "ऑफ़लाइन के लिए तैयार"
+  },
+  "healthCheck": {
+    "title": "डिवाइस और चैनल हेल्थ चेक",
+    "rerun": "हेल्थ चेक दोबारा चलाएं",
+    "disclaimerTitle": "महत्वपूर्ण सूचना",
+    "disclaimerBody": "लोकल जांच पास होने का अर्थ यह नहीं है कि बैंक या NPCI की ओर से लेनदेन सफल ही होगा।"
+  },
+  "payFlow": {
+    "title": "ऑफ़लाइन भुगतान प्रक्रिया",
+    "recommendedChannel": "सुझाया गया चैनल",
+    "openDialer": "फ़ोन डायलर खोलें",
+    "zeroCredentials": "SetuPay में कभी भी अपना UPI PIN या OTP दर्ज न करें।"
+  },
+  "transactionStatus": {
+    "title": "लेनदेन की स्थिति",
+    "awaitingNotice": "डायलर से वापस आ गए हैं। स्थिति की मैन्युअल पुष्टि करें या बैंक SMS पेस्ट करें।",
+    "retryBlockedTitle": "ऑटो-रीट्राई अवरुद्ध",
+    "retryBlockedBody": "जब स्थिति UNKNOWN या PENDING हो तो दोबारा भुगतान न करें।",
+    "pasteSms": "क्लिपबोर्ड से पेस्ट करें"
+  },
+  "history": {
+    "title": "लेनदेन इतिहास",
+    "searchPlaceholder": "बैंक, भुगतानकर्ता, UTR या नोट खोजें...",
+    "exportCsv": "CSV निर्यात करें",
+    "exportPdf": "PDF निर्यात करें",
+    "emptyTitle": "कोई मिलता हुआ लेनदेन नहीं"
+  },
+  "settings": {
+    "title": "सेटिंग्स और गोपनीयता",
+    "subtitle": "भाषा, थीम, वॉयस गाइड, बायोमेट्रिक लॉक और SIM सिमुलेशन चुनें।",
+    "languageSection": "ऐप भाषा",
+    "themeSection": "थीम / दिखावट",
+    "lightMode": "लाइट मोड",
+    "darkMode": "डार्क मोड",
+    "voiceSection": "वॉयस गाइडेंस",
+    "voiceDescription": "डिवाइस के स्पीच इंजन से चरण-दर-चरण निर्देश सुनें।",
+    "voiceTest": "वॉयस गाइड जांचें",
+    "voiceStop": "आवाज़ रोकें",
+    "biometricSection": "बायोमेट्रिक ऐप लॉक",
+    "biometricDescription": "SetuPay खोलते समय फ़िंगरप्रिंट या फ़ेस आईडी की मांग करें।",
+    "simSection": "SIM सिमुलेशन मोड (Expo Go)",
+    "simDescription": "Expo Go असली डुअल-SIM स्लॉट नहीं पढ़ सकता। परीक्षण के लिए एक परिदृश्य चुनें।",
+    "privacySection": "गोपनीयता और सीमित अनुमतियाँ",
+    "privacySummary": "READ_SMS, RECEIVE_SMS, SEND_SMS और CALL_PHONE app.json में अवरुद्ध हैं। आपका डेटा इसी डिवाइस पर रहता है।",
+    "versionLabel": "ऐप संस्करण"
+  }
+}
