@@ -1,8 +1,7 @@
 import { create } from 'zustand';
-import bankCatalogJson from '../../assets/banks_compatibility.json';
+import { listBanks } from '../data/repo/bankCatalogRepo';
 import {
   AppLanguage,
-  BankCatalog,
   BankConfig,
   HealthCheckItem,
   NetworkSnapshot,
@@ -11,35 +10,13 @@ import {
   ThemeMode,
   TransactionRecord,
 } from '../domain/model/models';
+import {
+  defaultSimManager,
+  getSimulatedSimsForMode,
+} from '../platform/telephony/mockSimManager';
 
-const initialCatalog = bankCatalogJson as BankCatalog;
-
-/**
- * Phase 1 default simulated SIM profiles.
- * In Phase 2, these move behind TelephonyContracts + mockSimManager.ts.
- */
-export const PHASE1_SIM_PROFILES: SimInfo[] = [
-  {
-    slotIndex: 1,
-    carrierName: 'Airtel (Simulated)',
-    countryIso: 'IN',
-    isRegistered: true,
-    signalStrength: 'GOOD',
-    isDefaultVoice: true,
-    isSimulated: true,
-    maskedLabel: 'SIM 1 • Primary',
-  },
-  {
-    slotIndex: 2,
-    carrierName: 'Jio (Simulated)',
-    countryIso: 'IN',
-    isRegistered: true,
-    signalStrength: 'WEAK',
-    isDefaultVoice: false,
-    isSimulated: true,
-    maskedLabel: 'SIM 2 • Secondary',
-  },
-];
+const initialBanks = listBanks();
+const initialSims = getSimulatedSimsForMode(defaultSimManager.getSimulationMode());
 
 interface AppState {
   hasCompletedOnboarding: boolean;
@@ -53,6 +30,8 @@ interface AppState {
   networkSnapshot: NetworkSnapshot;
   healthChecks: HealthCheckItem[];
   recentTransactions: TransactionRecord[];
+  biometricLockEnabled: boolean;
+  voiceGuidanceEnabled: boolean;
 
   completeOnboarding: () => void;
   setLanguage: (language: AppLanguage) => void;
@@ -64,17 +43,19 @@ interface AppState {
   setNetworkSnapshot: (snapshot: NetworkSnapshot) => void;
   setHealthChecks: (checks: HealthCheckItem[]) => void;
   setRecentTransactions: (records: TransactionRecord[]) => void;
+  setBiometricLockEnabled: (enabled: boolean) => void;
+  setVoiceGuidanceEnabled: (enabled: boolean) => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
   hasCompletedOnboarding: false,
   language: 'en',
   themeMode: 'light',
-  simSimulationMode: 'DUAL_SIM',
-  availableSims: PHASE1_SIM_PROFILES,
-  selectedSimSlot: 1,
-  banks: initialCatalog.banks,
-  selectedBankId: initialCatalog.banks[0]?.id ?? null,
+  simSimulationMode: defaultSimManager.getSimulationMode(),
+  availableSims: initialSims,
+  selectedSimSlot: initialSims[0]?.slotIndex ?? null,
+  banks: initialBanks,
+  selectedBankId: initialBanks[0]?.id ?? null,
   networkSnapshot: {
     isConnected: false,
     type: 'unknown',
@@ -84,6 +65,8 @@ export const useAppStore = create<AppState>((set) => ({
   },
   healthChecks: [],
   recentTransactions: [],
+  biometricLockEnabled: false,
+  voiceGuidanceEnabled: false,
 
   completeOnboarding: () => set({ hasCompletedOnboarding: true }),
   setLanguage: (language) => set({ language }),
@@ -92,8 +75,24 @@ export const useAppStore = create<AppState>((set) => ({
     set((state) => ({ themeMode: state.themeMode === 'light' ? 'dark' : 'light' })),
   setSelectedSimSlot: (selectedSimSlot) => set({ selectedSimSlot }),
   setSelectedBankId: (selectedBankId) => set({ selectedBankId }),
-  setSimSimulationMode: (simSimulationMode) => set({ simSimulationMode }),
+  setSimSimulationMode: (simSimulationMode) =>
+    set((state) => {
+      defaultSimManager.setSimulationMode(simSimulationMode);
+      const nextSims = getSimulatedSimsForMode(simSimulationMode);
+      const currentSlotStillExists =
+        state.selectedSimSlot !== null &&
+        nextSims.some((sim) => sim.slotIndex === state.selectedSimSlot);
+      return {
+        simSimulationMode,
+        availableSims: nextSims,
+        selectedSimSlot: currentSlotStillExists
+          ? state.selectedSimSlot
+          : (nextSims[0]?.slotIndex ?? null),
+      };
+    }),
   setNetworkSnapshot: (networkSnapshot) => set({ networkSnapshot }),
   setHealthChecks: (healthChecks) => set({ healthChecks }),
   setRecentTransactions: (recentTransactions) => set({ recentTransactions }),
+  setBiometricLockEnabled: (biometricLockEnabled) => set({ biometricLockEnabled }),
+  setVoiceGuidanceEnabled: (voiceGuidanceEnabled) => set({ voiceGuidanceEnabled }),
 }));
