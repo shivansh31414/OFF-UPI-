@@ -1,0 +1,69 @@
+{
+  "common": {
+    "appName": "ਸੇਤੂਪੇ ਆਫ਼ਨੈੱਟ UPI",
+    "backToHome": "ਹੋਮ ਤੇ ਵਾਪਸ ਜਾਓ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "save": "ਸੰਭਾਲੋ",
+    "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    "unknown": "ਅਣਜਾਣ"
+  },
+  "onboarding": {
+    "title": "ਆਫ਼ਲਾਈਨ UPI ਹੁਣ ਆਸਾਨ ਅਤੇ ਸੁਰੱਖਿਅਤ",
+    "subtitle": "*99# USSD ਅਤੇ UPI 123PAY ਲਈ ਗਾਈਡ ਕੀਤੀ ਸਹਾਇਤਾ, ਬਿਨਾਂ PIN/OTP ਸੰਭਾਲੇ।",
+    "getStarted": "ਸ਼ੁਰੂ ਕਰੋ",
+    "privacyTitle": "ਗੋਪਨੀਯਤਾ ਪਹਿਲਾਂ",
+    "privacyBody": "SetuPay ਵਿੱਚ ਕੋਈ READ_SMS, CALL_PHONE ਜਾਂ UPI PIN / OTP ਫੀਲਡ ਨਹੀਂ ਹੈ।"
+  },
+  "home": {
+    "quickPay": "ਆਫ਼ਲਾਈਨ ਭੁਗਤਾਨ ਸ਼ੁਰੂ ਕਰੋ",
+    "healthCheck": "ਹੈਲਥ ਚੈੱਕ",
+    "history": "ਲੈਣ-ਦੇਣ ਇਤਿਹਾਸ",
+    "settings": "ਸੈਟਿੰਗਜ਼ ਅਤੇ ਗੋਪਨੀਯਤਾ",
+    "offlineReady": "ਆਫ਼ਲਾਈਨ ਲਈ ਤਿਆਰ"
+  },
+  "healthCheck": {
+    "title": "ਡਿਵਾਈਸ ਅਤੇ ਚੈਨਲ ਹੈਲਥ ਚੈੱਕ",
+    "rerun": "ਹੈਲਥ ਚੈੱਕ ਦੁਬਾਰਾ ਚਲਾਓ",
+    "disclaimerTitle": "ਜ਼ਰੂਰੀ ਸੂਚਨਾ",
+    "disclaimerBody": "ਲੋਕਲ ਜਾਂਚ ਪਾਸ ਹੋਣ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਬੈਂਕ ਜਾਂ NPCI ਵੱਲੋਂ ਲੈਣ-ਦੇਣ ਸਫਲ ਹੀ ਹੋਵੇਗਾ।"
+  },
+  "payFlow": {
+    "title": "ਆਫ਼ਲਾਈਨ ਭੁਗਤਾਨ ਪ੍ਰਕਿਰਿਆ",
+    "recommendedChannel": "ਸੁਝਾਇਆ ਗਿਆ ਚੈਨਲ",
+    "openDialer": "ਫ਼ੋਨ ਡਾਇਲਰ ਖੋਲ੍ਹੋ",
+    "zeroCredentials": "SetuPay ਵਿੱਚ ਕਦੇ ਵੀ ਆਪਣਾ UPI PIN ਜਾਂ OTP ਦਰਜ ਨਾ ਕਰੋ।"
+  },
+  "transactionStatus": {
+    "title": "ਲੈਣ-ਦੇਣ ਦੀ ਸਥਿਤੀ",
+    "awaitingNotice": "ਡਾਇਲਰ ਤੋਂ ਵਾਪਸ ਆ ਗਏ ਹੋ। ਸਥਿਤੀ ਦੀ ਮੈਨੁਅਲ ਪੁਸ਼ਟੀ ਕਰੋ ਜਾਂ ਬੈਂਕ SMS ਪੇਸਟ ਕਰੋ।",
+    "retryBlockedTitle": "ਆਟੋ-ਰੀਟ੍ਰਾਈ ਬਲਾਕ",
+    "retryBlockedBody": "ਜਦੋਂ ਸਥਿਤੀ UNKNOWN ਜਾਂ PENDING ਹੋਵੇ ਤਾਂ ਦੁਬਾਰਾ ਭੁਗਤਾਨ ਨਾ ਕਰੋ।",
+    "pasteSms": "ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਪੇਸਟ ਕਰੋ"
+  },
+  "history": {
+    "title": "ਲੈਣ-ਦੇਣ ਇਤਿਹਾਸ",
+    "searchPlaceholder": "ਬੈਂਕ, ਪ੍ਰਾਪਤਕਰਤਾ, UTR ਜਾਂ ਨੋਟ ਲੱਭੋ...",
+    "exportCsv": "CSV ਐਕਸਪੋਰਟ ਕਰੋ",
+    "exportPdf": "PDF ਐਕਸਪੋਰਟ ਕਰੋ",
+    "emptyTitle": "ਕੋਈ ਮਿਲਦਾ ਲੈਣ-ਦੇਣ ਨਹੀਂ"
+  },
+  "settings": {
+    "title": "ਸੈਟਿੰਗਜ਼ ਅਤੇ ਗੋਪਨੀਯਤਾ",
+    "subtitle": "ਭਾਸ਼ਾ, ਥੀਮ, ਵਾਇਸ ਗਾਈਡ, ਬਾਇਓਮੈਟ੍ਰਿਕ ਲੌਕ ਅਤੇ SIM ਸਿਮੂਲੇਸ਼ਨ ਚੁਣੋ।",
+    "languageSection": "ਐਪ ਭਾਸ਼ਾ",
+    "themeSection": "ਥੀਮ / ਦਿੱਖ",
+    "lightMode": "ਲਾਈਟ ਮੋਡ",
+    "darkMode": "ਡਾਰਕ ਮੋਡ",
+    "voiceSection": "ਵਾਇਸ ਗਾਈਡੈਂਸ",
+    "voiceDescription": "ਡਿਵਾਈਸ ਦੇ ਸਪੀਚ ਇੰਜਣ ਰਾਹੀਂ ਕਦਮ-ਦਰ-ਕਦਮ ਹਦਾਇਤਾਂ ਸੁਣੋ।",
+    "voiceTest": "ਵਾਇਸ ਗਾਈਡ ਟੈਸਟ ਕਰੋ",
+    "voiceStop": "ਆਵਾਜ਼ ਰੋਕੋ",
+    "biometricSection": "ਬਾਇਓਮੈਟ੍ਰਿਕ ਐਪ ਲੌਕ",
+    "biometricDescription": "SetuPay ਖੋਲ੍ਹਦੇ ਸਮੇਂ ਫਿੰਗਰਪ੍ਰਿੰਟ ਜਾਂ ਫੇਸ ਆਈਡੀ ਦੀ ਮੰਗ ਕਰੋ।",
+    "simSection": "SIM ਸਿਮੂਲੇਸ਼ਨ ਮੋਡ (Expo Go)",
+    "simDescription": "Expo Go ਅਸਲੀ ਡੁਅਲ-SIM ਸਲਾਟ ਨਹੀਂ ਪੜ੍ਹ ਸਕਦਾ। ਟੈਸਟ ਲਈ ਇੱਕ ਦ੍ਰਿਸ਼ ਚੁਣੋ।",
+    "privacySection": "ਗੋਪਨੀਯਤਾ ਅਤੇ ਸੀਮਤ ਇਜਾਜ਼ਤਾਂ",
+    "privacySummary": "READ_SMS, RECEIVE_SMS, SEND_SMS ਅਤੇ CALL_PHONE app.json ਵਿੱਚ ਬਲਾਕ ਹਨ। ਤੁਹਾਡਾ ਡਾਟਾ ਇਸੇ ਡਿਵਾਈਸ ਤੇ ਰਹਿੰਦਾ ਹੈ।",
+    "versionLabel": "ਐਪ ਵਰਜਨ"
+  }
+}
