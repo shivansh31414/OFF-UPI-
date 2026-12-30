@@ -1,0 +1,69 @@
+{
+  "common": {
+    "appName": "SetuPay OFFNET UPI",
+    "backToHome": "Back to Home",
+    "cancel": "Cancel",
+    "save": "Save",
+    "retry": "Retry",
+    "unknown": "Unknown"
+  },
+  "onboarding": {
+    "title": "Offline UPI Made Accessible",
+    "subtitle": "Guided *99# USSD and UPI 123PAY orchestration with zero credential capture.",
+    "getStarted": "Get Started",
+    "privacyTitle": "Privacy First",
+    "privacyBody": "No READ_SMS, no CALL_PHONE, and no UPI PIN or OTP fields inside SetuPay."
+  },
+  "home": {
+    "quickPay": "Start Offline Payment",
+    "healthCheck": "Health Check",
+    "history": "Transaction History",
+    "settings": "Settings & Privacy",
+    "offlineReady": "Offline Ready"
+  },
+  "healthCheck": {
+    "title": "Device & Channel Health Check",
+    "rerun": "Re-run Health Check",
+    "disclaimerTitle": "Important Disclaimer",
+    "disclaimerBody": "Passing local device diagnostics does not guarantee bank-side or NPCI UPI success."
+  },
+  "payFlow": {
+    "title": "Offline Payment Flow",
+    "recommendedChannel": "Recommended Channel",
+    "openDialer": "Open Native Dialer",
+    "zeroCredentials": "Never enter your UPI PIN or OTP in SetuPay."
+  },
+  "transactionStatus": {
+    "title": "Transaction Status",
+    "awaitingNotice": "Returned from dialer. Confirm status manually or paste your bank SMS.",
+    "retryBlockedTitle": "Auto-Retry Blocked",
+    "retryBlockedBody": "Do not retry while a transaction is UNKNOWN or PENDING.",
+    "pasteSms": "Paste from Clipboard"
+  },
+  "history": {
+    "title": "Transaction History",
+    "searchPlaceholder": "Search bank, payee hint, UTR, or note...",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF",
+    "emptyTitle": "No matching transactions"
+  },
+  "settings": {
+    "title": "Settings & Privacy",
+    "subtitle": "Configure language, theme, voice guidance, biometric lock, and SIM simulation.",
+    "languageSection": "App Language",
+    "themeSection": "Appearance",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "voiceSection": "Voice Guidance",
+    "voiceDescription": "Speak step-by-step instructions aloud using your device speech engine.",
+    "voiceTest": "Test Voice Guide",
+    "voiceStop": "Stop Voice",
+    "biometricSection": "Biometric App Lock",
+    "biometricDescription": "Require fingerprint or Face ID when opening SetuPay.",
+    "simSection": "SIM Simulation Mode (Expo Go)",
+    "simDescription": "Standard Expo Go cannot inspect physical dual-SIM slots. Choose a mock scenario.",
+    "privacySection": "Privacy & Minimal Permissions",
+    "privacySummary": "READ_SMS, RECEIVE_SMS, SEND_SMS, and CALL_PHONE are explicitly blocked in app.json. Your journal stays on this device.",
+    "versionLabel": "App Version"
+  }
+}
