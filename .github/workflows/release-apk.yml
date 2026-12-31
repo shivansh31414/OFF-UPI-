@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Resolve release version and tag
         id: meta
@@ -50,17 +50,16 @@ jobs:
           echo "Resolved version=${VERSION}, tag=${TAG_NAME}, artifact=${APK_NAME}"
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
           cache: 'npm'
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'gradle'
 
       - name: Install dependencies
         run: npm ci
@@ -69,6 +68,16 @@ jobs:
         env:
           CI: '1'
         run: npx expo prebuild --platform android --clean --no-install
+
+      - name: Cache Gradle dependencies
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            gradle-${{ runner.os }}-
 
       - name: Make Gradle wrapper executable
         run: chmod +x android/gradlew
@@ -120,7 +129,7 @@ jobs:
           ls -lh "${TARGET_APK}"
 
       - name: Upload APK as workflow artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ${{ steps.meta.outputs.apk_name }}
           path: dist/${{ steps.meta.outputs.apk_name }}
